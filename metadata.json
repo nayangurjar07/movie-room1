@@ -1,0 +1,6 @@
+{
+  "name": "KinoRoom",
+  "description": "Watch movies in perfect sync from Google Drive links, direct streams, local files, or screen share with live voice chat and room messaging.",
+  "requestFramePermissions": ["microphone", "camera", "display-capture"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
